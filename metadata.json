@@ -1,0 +1,24 @@
+{
+    "name": "linux-headers",
+    "version": "6.17",
+    "type": "misc",
+    "architecture": "all",
+    "description": "Linux kernel headers for userspace development - architecture independent",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "GPL-2.0",
+    "tags": [
+        "linux",
+        "kernel",
+        "headers",
+        "development",
+        "system"
+    ],
+    "homepage": "https://www.kernel.org/",
+    "dependencies": [],
+    "conflicts": [],
+    "provides": [
+        "linux-headers"
+    ],
+    "replaces": [],
+    "conf": []
+}
